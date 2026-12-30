@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 荣耀钱包 | `com.hihonor.wallet` | 11.0.4.300 | ✅ 卡面读取、替换、原图同步 |
 | 欧加系钱包 | `com.finshell.wallet` | 5.52.0 ~ 5.53.0 | ✅ 卡面读取、替换 |
-| 小米智能卡 | `com.miui.tsmclient` | 26.10.09.4.f | 🚧 适配中 |
+| 小米智能卡 | `com.miui.tsmclient` | 26.10.09.4.f | ✅ 卡面读取、替换 |
 
 本模块需设备 Android 版本为 13 及以上，LSPosed 的 libxposed API 版本为 101 及以上。
 
@@ -29,7 +29,7 @@
   通过将制作好的卡面进行导出，你可以轻易将卡面分享给他人或进行备份保存，或者导入他人完成的精致卡面。
 
 ## 食用方法
-从 [Releases](https://github.com/sofa7320/oh-my-nfc-card/releases/latest) 下载模块并安装，然后在 LSPosed 管理器中进行勾选对应的模块作用域。启动模块 App 后再启动钱包应用，回到模块 App 内刷新，即可看到当前钱包内的 NFC 卡片。
+从 [Releases](https://github.com/Xposed-Modules-Repo/io.github.sofa7320.ohmynfccard/releases) 下载模块并安装，然后在 LSPosed 管理器中进行勾选对应的模块作用域。启动模块 App 后再启动钱包应用，回到模块 App 内刷新，即可看到当前钱包内的 NFC 卡片。
 
 若你是开发者，请准备 JDK 21 及以上版本和 Android SDK 37 编译本项目。
 
